@@ -1,2 +1,3 @@
-print("Top skret")
-
+print("Top skret!!!")
+print("Hellyea")
+print("Under skret")
